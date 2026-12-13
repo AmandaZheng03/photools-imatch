@@ -123,3 +123,4 @@ Version sets link related files such as raw and JPEG or an edited and original c
 Photools Imatch is a commercial product of photools.com. Windows, JPEG, TIFF, and XMP are trademarks of their respective owners. Feature availability and dialog names may change between Imatch releases; consult the official documentation for your installed version.
 
 <!-- m:ae772c95e1 -->
+
